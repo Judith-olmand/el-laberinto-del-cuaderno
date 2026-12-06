@@ -1,62 +1,88 @@
+class_name Caballero
 extends CharacterBody2D
 
-@export var velocidad = 200
-var screen_size
+signal golpeado
+
+@export var velocidad := 200.0
+@export var duracionInvulnerabilidad := 1.5
+
+# Última dirección en la que se movió (para lanzar la poción).
+var direccionMirada := Vector2.DOWN
+var invulnerableRestante := 0.0
+var puedeMoverse := true
+# Orden de pulsación: la última flecha pulsada manda (movimiento en 4 direcciones).
+var accionesPulsadas: Array[StringName] = []
+
+const ACCIONES := {
+	&"mov_derecha": Vector2.RIGHT,
+	&"mov_izquierda": Vector2.LEFT,
+	&"mov_abajo": Vector2.DOWN,
+	&"mov_arriba": Vector2.UP,
+}
 
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	screen_size = get_viewport_rect().size
+	add_to_group("caballero")
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	var velocity = Vector2.ZERO
-	
-	if Input.is_action_pressed("mov_derecha"):
-		velocity.x +=1
 
-	if Input.is_action_pressed("mov_izquierda"):
-		velocity.x -=1
-		
-	if Input.is_action_pressed("mov_abajo"):
-		velocity.y +=1
-		
-	if Input.is_action_pressed("mov_arriba"):
-		velocity.y -=1
-		
-	if velocity.length() > 0:
-		velocity = velocity.normalized() * velocidad
-		if Input.is_action_pressed("mov_derecha") || Input.is_action_pressed("mov_arriba") && Input.is_action_pressed("mov_derecha") || Input.is_action_pressed("mov_derecha") && Input.is_action_pressed("mov_abajo") :
-			$AnimatedSprite2D.play("correrDerecha")
-		elif Input.is_action_pressed("mov_izquierda") || Input.is_action_pressed("mov_abajo") || Input.is_action_pressed("mov_arriba"):
-			$AnimatedSprite2D.play("correrIzquierda")
-	else:
-		$AnimatedSprite2D.play("quieto")
-#
-			#
-	position += velocity * delta
-	#position = position.clamp(Vector2.ZERO, screen_size)
-			
+func _physics_process(delta: float) -> void:
+	actualizarInvulnerabilidad(delta)
 
-func _physics_process(_delta: float) -> void:
-	var dir = Input.get_vector("mov_izquierda", "mov_derecha", "mov_arriba", "mov_abajo")
-	velocity = dir * velocity
-	var antes = position
+	var direccion := Vector2.ZERO
+	if puedeMoverse:
+		direccion = leerDireccion()
+	# La velocidad se ajusta a la escala del nivel para que todos se jueguen igual.
+	var escalaNivel := 1.0
+	var padre := get_parent() as Node2D
+	if padre != null:
+		escalaNivel = padre.scale.x
+	velocity = direccion * velocidad * escalaNivel
 	move_and_slide()
-	
-	#if dir != Vector2.ZERO:
-		#print("vel:", velocity, "velocidad:", velocity, " movimiento:", position - antes, " choques:", get_slide_collision_count())
-		#for i in get_slide_collision_count():
-			#print("choca con: ", get_slide_collision(i).get_collider().name)
+	animarCaballero(direccion)
 
-	if dir.length() > 0:
-		if dir.x > 0:
-			$AnimatedSprite2D.play("correrDerecha")
-		else:
-			$AnimatedSprite2D.play("correrIzquierda")
+
+func leerDireccion() -> Vector2:
+	for accion in ACCIONES:
+		if Input.is_action_just_pressed(accion):
+			accionesPulsadas.erase(accion)
+			accionesPulsadas.append(accion)
+		elif not Input.is_action_pressed(accion):
+			accionesPulsadas.erase(accion)
+	if accionesPulsadas.is_empty():
+		return Vector2.ZERO
+	var direccion: Vector2 = ACCIONES[accionesPulsadas.back()]
+	direccionMirada = direccion
+	return direccion
+
+
+func animarCaballero(direccion: Vector2) -> void:
+	var sprite := $AnimatedSprite2D as AnimatedSprite2D
+	if direccion == Vector2.ZERO:
+		sprite.play("quieto")
+	elif direccion.x > 0.0 or direccion.y < 0.0:
+		sprite.play("correrDerecha")
 	else:
-		$AnimatedSprite2D.play("quieto")
-	
-	
-	
-	
+		sprite.play("correrIzquierda")
+
+
+# Posición (en coordenadas del nivel) de los pies del caballero: donde está su colisión.
+func posicionPies() -> Vector2:
+	return position + ($CollisionShape2D as CollisionShape2D).position * scale
+
+
+# Devuelve true si el golpe se ha aplicado (no estaba en periodo de invulnerabilidad).
+func recibirGolpe() -> bool:
+	if invulnerableRestante > 0.0:
+		return false
+	invulnerableRestante = duracionInvulnerabilidad
+	golpeado.emit()
+	return true
+
+
+func actualizarInvulnerabilidad(delta: float) -> void:
+	if invulnerableRestante > 0.0:
+		invulnerableRestante -= delta
+		# Parpadeo mientras es invulnerable.
+		modulate.a = 0.35 if int(invulnerableRestante * 10.0) % 2 == 0 else 1.0
+		if invulnerableRestante <= 0.0:
+			modulate.a = 1.0

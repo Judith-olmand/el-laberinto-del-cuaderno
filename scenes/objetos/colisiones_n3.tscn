@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3]
+[gd_scene format=3 uid="uid://dw76fhwcluvms"]
 
 [sub_resource type="RectangleShape2D" id="S0"]
 size = Vector2(1968, 48)
@@ -54,801 +54,799 @@ size = Vector2(624, 48)
 [sub_resource type="RectangleShape2D" id="SDoor"]
 size = Vector2(48, 48)
 
-[node name="NivelColisiones" type="Node2D"]
+[node name="NivelColisiones" type="Node2D" unique_id=530502521]
 
-[node name="Walls" type="StaticBody2D" parent="."]
-collision_layer = 1
+[node name="Walls" type="StaticBody2D" parent="." unique_id=453466823]
 collision_mask = 0
 
-[node name="Wall0" type="CollisionShape2D" parent="Walls"]
+[node name="Wall0" type="CollisionShape2D" parent="Walls" unique_id=775807497]
 position = Vector2(984, 24)
 shape = SubResource("S0")
 
-[node name="Wall1" type="CollisionShape2D" parent="Walls"]
+[node name="Wall1" type="CollisionShape2D" parent="Walls" unique_id=1989501553]
 position = Vector2(24, 1008)
 shape = SubResource("S1")
 
-[node name="Wall2" type="CollisionShape2D" parent="Walls"]
+[node name="Wall2" type="CollisionShape2D" parent="Walls" unique_id=874944701]
 position = Vector2(504, 96)
 shape = SubResource("S2")
 
-[node name="Wall3" type="CollisionShape2D" parent="Walls"]
+[node name="Wall3" type="CollisionShape2D" parent="Walls" unique_id=1353442321]
 position = Vector2(1464, 96)
 shape = SubResource("S2")
 
-[node name="Wall4" type="CollisionShape2D" parent="Walls"]
+[node name="Wall4" type="CollisionShape2D" parent="Walls" unique_id=957479309]
 position = Vector2(1944, 1008)
 shape = SubResource("S1")
 
-[node name="Wall5" type="CollisionShape2D" parent="Walls"]
+[node name="Wall5" type="CollisionShape2D" parent="Walls" unique_id=1885300417]
 position = Vector2(288, 120)
 shape = SubResource("S3")
 
-[node name="Wall6" type="CollisionShape2D" parent="Walls"]
+[node name="Wall6" type="CollisionShape2D" parent="Walls" unique_id=1096678444]
 position = Vector2(600, 168)
 shape = SubResource("S4")
 
-[node name="Wall7" type="CollisionShape2D" parent="Walls"]
+[node name="Wall7" type="CollisionShape2D" parent="Walls" unique_id=191083878]
 position = Vector2(792, 120)
 shape = SubResource("S5")
 
-[node name="Wall8" type="CollisionShape2D" parent="Walls"]
+[node name="Wall8" type="CollisionShape2D" parent="Walls" unique_id=1310406611]
 position = Vector2(984, 312)
 shape = SubResource("S6")
 
-[node name="Wall9" type="CollisionShape2D" parent="Walls"]
+[node name="Wall9" type="CollisionShape2D" parent="Walls" unique_id=1557790244]
 position = Vector2(1176, 120)
 shape = SubResource("S5")
 
-[node name="Wall10" type="CollisionShape2D" parent="Walls"]
+[node name="Wall10" type="CollisionShape2D" parent="Walls" unique_id=1952520160]
 position = Vector2(1368, 168)
 shape = SubResource("S4")
 
-[node name="Wall11" type="CollisionShape2D" parent="Walls"]
+[node name="Wall11" type="CollisionShape2D" parent="Walls" unique_id=900111418]
 position = Vector2(1680, 120)
 shape = SubResource("S3")
 
-[node name="Wall12" type="CollisionShape2D" parent="Walls"]
+[node name="Wall12" type="CollisionShape2D" parent="Walls" unique_id=721347576]
 position = Vector2(216, 240)
 shape = SubResource("S7")
 
-[node name="Wall13" type="CollisionShape2D" parent="Walls"]
+[node name="Wall13" type="CollisionShape2D" parent="Walls" unique_id=1663008469]
 position = Vector2(408, 192)
 shape = SubResource("S2")
 
-[node name="Wall14" type="CollisionShape2D" parent="Walls"]
+[node name="Wall14" type="CollisionShape2D" parent="Walls" unique_id=964364253]
 position = Vector2(792, 240)
 shape = SubResource("S7")
 
-[node name="Wall15" type="CollisionShape2D" parent="Walls"]
+[node name="Wall15" type="CollisionShape2D" parent="Walls" unique_id=1837037360]
 position = Vector2(1176, 240)
 shape = SubResource("S7")
 
-[node name="Wall16" type="CollisionShape2D" parent="Walls"]
+[node name="Wall16" type="CollisionShape2D" parent="Walls" unique_id=488893394]
 position = Vector2(1560, 192)
 shape = SubResource("S2")
 
-[node name="Wall17" type="CollisionShape2D" parent="Walls"]
+[node name="Wall17" type="CollisionShape2D" parent="Walls" unique_id=1166509334]
 position = Vector2(1752, 240)
 shape = SubResource("S7")
 
-[node name="Wall18" type="CollisionShape2D" parent="Walls"]
+[node name="Wall18" type="CollisionShape2D" parent="Walls" unique_id=1086016468]
 position = Vector2(120, 408)
 shape = SubResource("S6")
 
-[node name="Wall19" type="CollisionShape2D" parent="Walls"]
+[node name="Wall19" type="CollisionShape2D" parent="Walls" unique_id=1561727437]
 position = Vector2(312, 216)
 shape = SubResource("S8")
 
-[node name="Wall20" type="CollisionShape2D" parent="Walls"]
+[node name="Wall20" type="CollisionShape2D" parent="Walls" unique_id=2033937462]
 position = Vector2(480, 216)
 shape = SubResource("S9")
 
-[node name="Wall21" type="CollisionShape2D" parent="Walls"]
+[node name="Wall21" type="CollisionShape2D" parent="Walls" unique_id=1900307369]
 position = Vector2(696, 408)
 shape = SubResource("S6")
 
-[node name="Wall22" type="CollisionShape2D" parent="Walls"]
+[node name="Wall22" type="CollisionShape2D" parent="Walls" unique_id=1942154371]
 position = Vector2(912, 216)
 shape = SubResource("S9")
 
-[node name="Wall23" type="CollisionShape2D" parent="Walls"]
+[node name="Wall23" type="CollisionShape2D" parent="Walls" unique_id=1131847548]
 position = Vector2(1056, 216)
 shape = SubResource("S9")
 
-[node name="Wall24" type="CollisionShape2D" parent="Walls"]
+[node name="Wall24" type="CollisionShape2D" parent="Walls" unique_id=1699832426]
 position = Vector2(1272, 408)
 shape = SubResource("S6")
 
-[node name="Wall25" type="CollisionShape2D" parent="Walls"]
+[node name="Wall25" type="CollisionShape2D" parent="Walls" unique_id=1404911691]
 position = Vector2(1488, 216)
 shape = SubResource("S9")
 
-[node name="Wall26" type="CollisionShape2D" parent="Walls"]
+[node name="Wall26" type="CollisionShape2D" parent="Walls" unique_id=974030526]
 position = Vector2(1656, 216)
 shape = SubResource("S8")
 
-[node name="Wall27" type="CollisionShape2D" parent="Walls"]
+[node name="Wall27" type="CollisionShape2D" parent="Walls" unique_id=1829070578]
 position = Vector2(1848, 408)
 shape = SubResource("S6")
 
-[node name="Wall28" type="CollisionShape2D" parent="Walls"]
+[node name="Wall28" type="CollisionShape2D" parent="Walls" unique_id=1325149441]
 position = Vector2(288, 312)
 shape = SubResource("S9")
 
-[node name="Wall29" type="CollisionShape2D" parent="Walls"]
+[node name="Wall29" type="CollisionShape2D" parent="Walls" unique_id=1453293123]
 position = Vector2(576, 312)
 shape = SubResource("S10")
 
-[node name="Wall30" type="CollisionShape2D" parent="Walls"]
+[node name="Wall30" type="CollisionShape2D" parent="Walls" unique_id=488586304]
 position = Vector2(864, 312)
 shape = SubResource("S9")
 
-[node name="Wall31" type="CollisionShape2D" parent="Walls"]
+[node name="Wall31" type="CollisionShape2D" parent="Walls" unique_id=1243035638]
 position = Vector2(1104, 312)
 shape = SubResource("S9")
 
-[node name="Wall32" type="CollisionShape2D" parent="Walls"]
+[node name="Wall32" type="CollisionShape2D" parent="Walls" unique_id=1478406051]
 position = Vector2(1392, 312)
 shape = SubResource("S10")
 
-[node name="Wall33" type="CollisionShape2D" parent="Walls"]
+[node name="Wall33" type="CollisionShape2D" parent="Walls" unique_id=1064147461]
 position = Vector2(1680, 312)
 shape = SubResource("S9")
 
-[node name="Wall34" type="CollisionShape2D" parent="Walls"]
+[node name="Wall34" type="CollisionShape2D" parent="Walls" unique_id=1373821328]
 position = Vector2(312, 432)
 shape = SubResource("S7")
 
-[node name="Wall35" type="CollisionShape2D" parent="Walls"]
+[node name="Wall35" type="CollisionShape2D" parent="Walls" unique_id=1714315687]
 position = Vector2(408, 384)
 shape = SubResource("S2")
 
-[node name="Wall36" type="CollisionShape2D" parent="Walls"]
+[node name="Wall36" type="CollisionShape2D" parent="Walls" unique_id=479633265]
 position = Vector2(504, 432)
 shape = SubResource("S7")
 
-[node name="Wall37" type="CollisionShape2D" parent="Walls"]
+[node name="Wall37" type="CollisionShape2D" parent="Walls" unique_id=628689772]
 position = Vector2(888, 432)
 shape = SubResource("S7")
 
-[node name="Wall38" type="CollisionShape2D" parent="Walls"]
+[node name="Wall38" type="CollisionShape2D" parent="Walls" unique_id=1516403114]
 position = Vector2(1080, 432)
 shape = SubResource("S7")
 
-[node name="Wall39" type="CollisionShape2D" parent="Walls"]
+[node name="Wall39" type="CollisionShape2D" parent="Walls" unique_id=964422511]
 position = Vector2(1464, 432)
 shape = SubResource("S7")
 
-[node name="Wall40" type="CollisionShape2D" parent="Walls"]
+[node name="Wall40" type="CollisionShape2D" parent="Walls" unique_id=219755618]
 position = Vector2(1560, 384)
 shape = SubResource("S2")
 
-[node name="Wall41" type="CollisionShape2D" parent="Walls"]
+[node name="Wall41" type="CollisionShape2D" parent="Walls" unique_id=2137923438]
 position = Vector2(1656, 432)
 shape = SubResource("S7")
 
-[node name="Wall42" type="CollisionShape2D" parent="Walls"]
+[node name="Wall42" type="CollisionShape2D" parent="Walls" unique_id=1194334509]
 position = Vector2(192, 408)
 shape = SubResource("S9")
 
-[node name="Wall43" type="CollisionShape2D" parent="Walls"]
+[node name="Wall43" type="CollisionShape2D" parent="Walls" unique_id=1580992304]
 position = Vector2(600, 552)
 shape = SubResource("S11")
 
-[node name="Wall44" type="CollisionShape2D" parent="Walls"]
+[node name="Wall44" type="CollisionShape2D" parent="Walls" unique_id=340129922]
 position = Vector2(768, 408)
 shape = SubResource("S9")
 
-[node name="Wall45" type="CollisionShape2D" parent="Walls"]
+[node name="Wall45" type="CollisionShape2D" parent="Walls" unique_id=132807902]
 position = Vector2(1200, 408)
 shape = SubResource("S9")
 
-[node name="Wall46" type="CollisionShape2D" parent="Walls"]
+[node name="Wall46" type="CollisionShape2D" parent="Walls" unique_id=1431845825]
 position = Vector2(1368, 552)
 shape = SubResource("S11")
 
-[node name="Wall47" type="CollisionShape2D" parent="Walls"]
+[node name="Wall47" type="CollisionShape2D" parent="Walls" unique_id=1992041934]
 position = Vector2(1776, 408)
 shape = SubResource("S9")
 
-[node name="Wall48" type="CollisionShape2D" parent="Walls"]
+[node name="Wall48" type="CollisionShape2D" parent="Walls" unique_id=1536887855]
 position = Vector2(216, 552)
 shape = SubResource("S4")
 
-[node name="Wall49" type="CollisionShape2D" parent="Walls"]
+[node name="Wall49" type="CollisionShape2D" parent="Walls" unique_id=277175310]
 position = Vector2(432, 504)
 shape = SubResource("S9")
 
-[node name="Wall50" type="CollisionShape2D" parent="Walls"]
+[node name="Wall50" type="CollisionShape2D" parent="Walls" unique_id=96623717]
 position = Vector2(816, 504)
 shape = SubResource("S9")
 
-[node name="Wall51" type="CollisionShape2D" parent="Walls"]
+[node name="Wall51" type="CollisionShape2D" parent="Walls" unique_id=1537626277]
 position = Vector2(1152, 504)
 shape = SubResource("S9")
 
-[node name="Wall52" type="CollisionShape2D" parent="Walls"]
+[node name="Wall52" type="CollisionShape2D" parent="Walls" unique_id=1476715332]
 position = Vector2(1536, 504)
 shape = SubResource("S9")
 
-[node name="Wall53" type="CollisionShape2D" parent="Walls"]
+[node name="Wall53" type="CollisionShape2D" parent="Walls" unique_id=561739358]
 position = Vector2(1752, 552)
 shape = SubResource("S4")
 
-[node name="Wall54" type="CollisionShape2D" parent="Walls"]
+[node name="Wall54" type="CollisionShape2D" parent="Walls" unique_id=1503849799]
 position = Vector2(336, 600)
 shape = SubResource("S10")
 
-[node name="Wall55" type="CollisionShape2D" parent="Walls"]
+[node name="Wall55" type="CollisionShape2D" parent="Walls" unique_id=490961472]
 position = Vector2(528, 600)
 shape = SubResource("S9")
 
-[node name="Wall56" type="CollisionShape2D" parent="Walls"]
+[node name="Wall56" type="CollisionShape2D" parent="Walls" unique_id=845032642]
 position = Vector2(768, 600)
 shape = SubResource("S9")
 
-[node name="Wall57" type="CollisionShape2D" parent="Walls"]
+[node name="Wall57" type="CollisionShape2D" parent="Walls" unique_id=558107284]
 position = Vector2(888, 600)
 shape = SubResource("S8")
 
-[node name="Wall58" type="CollisionShape2D" parent="Walls"]
+[node name="Wall58" type="CollisionShape2D" parent="Walls" unique_id=2071231894]
 position = Vector2(984, 696)
 shape = SubResource("S12")
 
-[node name="Wall59" type="CollisionShape2D" parent="Walls"]
+[node name="Wall59" type="CollisionShape2D" parent="Walls" unique_id=1869106293]
 position = Vector2(1080, 600)
 shape = SubResource("S8")
 
-[node name="Wall60" type="CollisionShape2D" parent="Walls"]
+[node name="Wall60" type="CollisionShape2D" parent="Walls" unique_id=1665045833]
 position = Vector2(1200, 600)
 shape = SubResource("S9")
 
-[node name="Wall61" type="CollisionShape2D" parent="Walls"]
+[node name="Wall61" type="CollisionShape2D" parent="Walls" unique_id=2144775568]
 position = Vector2(1440, 600)
 shape = SubResource("S9")
 
-[node name="Wall62" type="CollisionShape2D" parent="Walls"]
+[node name="Wall62" type="CollisionShape2D" parent="Walls" unique_id=211828208]
 position = Vector2(1632, 600)
 shape = SubResource("S10")
 
-[node name="Wall63" type="CollisionShape2D" parent="Walls"]
+[node name="Wall63" type="CollisionShape2D" parent="Walls" unique_id=792092443]
 position = Vector2(408, 720)
 shape = SubResource("S7")
 
-[node name="Wall64" type="CollisionShape2D" parent="Walls"]
+[node name="Wall64" type="CollisionShape2D" parent="Walls" unique_id=1653222509]
 position = Vector2(1560, 720)
 shape = SubResource("S7")
 
-[node name="Wall65" type="CollisionShape2D" parent="Walls"]
+[node name="Wall65" type="CollisionShape2D" parent="Walls" unique_id=710935821]
 position = Vector2(192, 696)
 shape = SubResource("S3")
 
-[node name="Wall66" type="CollisionShape2D" parent="Walls"]
+[node name="Wall66" type="CollisionShape2D" parent="Walls" unique_id=822675867]
 position = Vector2(480, 696)
 shape = SubResource("S9")
 
-[node name="Wall67" type="CollisionShape2D" parent="Walls"]
+[node name="Wall67" type="CollisionShape2D" parent="Walls" unique_id=1334747272]
 position = Vector2(696, 768)
 shape = SubResource("S7")
 
-[node name="Wall68" type="CollisionShape2D" parent="Walls"]
+[node name="Wall68" type="CollisionShape2D" parent="Walls" unique_id=227221314]
 position = Vector2(792, 768)
 shape = SubResource("S7")
 
-[node name="Wall69" type="CollisionShape2D" parent="Walls"]
+[node name="Wall69" type="CollisionShape2D" parent="Walls" unique_id=1753343860]
 position = Vector2(888, 696)
 shape = SubResource("S8")
 
-[node name="Wall70" type="CollisionShape2D" parent="Walls"]
+[node name="Wall70" type="CollisionShape2D" parent="Walls" unique_id=2029050512]
 position = Vector2(1080, 696)
 shape = SubResource("S8")
 
-[node name="Wall71" type="CollisionShape2D" parent="Walls"]
+[node name="Wall71" type="CollisionShape2D" parent="Walls" unique_id=1609733995]
 position = Vector2(1176, 768)
 shape = SubResource("S7")
 
-[node name="Wall72" type="CollisionShape2D" parent="Walls"]
+[node name="Wall72" type="CollisionShape2D" parent="Walls" unique_id=1523326265]
 position = Vector2(1272, 768)
 shape = SubResource("S7")
 
-[node name="Wall73" type="CollisionShape2D" parent="Walls"]
+[node name="Wall73" type="CollisionShape2D" parent="Walls" unique_id=1672275826]
 position = Vector2(1488, 696)
 shape = SubResource("S9")
 
-[node name="Wall74" type="CollisionShape2D" parent="Walls"]
+[node name="Wall74" type="CollisionShape2D" parent="Walls" unique_id=348169904]
 position = Vector2(1776, 696)
 shape = SubResource("S3")
 
-[node name="Wall75" type="CollisionShape2D" parent="Walls"]
+[node name="Wall75" type="CollisionShape2D" parent="Walls" unique_id=990962729]
 position = Vector2(240, 792)
 shape = SubResource("S3")
 
-[node name="Wall76" type="CollisionShape2D" parent="Walls"]
+[node name="Wall76" type="CollisionShape2D" parent="Walls" unique_id=1010184953]
 position = Vector2(576, 792)
 shape = SubResource("S10")
 
-[node name="Wall77" type="CollisionShape2D" parent="Walls"]
+[node name="Wall77" type="CollisionShape2D" parent="Walls" unique_id=1100453565]
 position = Vector2(888, 1032)
 shape = SubResource("S13")
 
-[node name="Wall78" type="CollisionShape2D" parent="Walls"]
+[node name="Wall78" type="CollisionShape2D" parent="Walls" unique_id=2027639888]
 position = Vector2(1080, 1032)
 shape = SubResource("S13")
 
-[node name="Wall79" type="CollisionShape2D" parent="Walls"]
+[node name="Wall79" type="CollisionShape2D" parent="Walls" unique_id=218267269]
 position = Vector2(1392, 792)
 shape = SubResource("S10")
 
-[node name="Wall80" type="CollisionShape2D" parent="Walls"]
+[node name="Wall80" type="CollisionShape2D" parent="Walls" unique_id=1987433736]
 position = Vector2(1728, 792)
 shape = SubResource("S3")
 
-[node name="Wall81" type="CollisionShape2D" parent="Walls"]
+[node name="Wall81" type="CollisionShape2D" parent="Walls" unique_id=21785143]
 position = Vector2(120, 888)
 shape = SubResource("S8")
 
-[node name="Wall82" type="CollisionShape2D" parent="Walls"]
+[node name="Wall82" type="CollisionShape2D" parent="Walls" unique_id=49416371]
 position = Vector2(264, 888)
 shape = SubResource("S14")
 
-[node name="Wall83" type="CollisionShape2D" parent="Walls"]
+[node name="Wall83" type="CollisionShape2D" parent="Walls" unique_id=364927593]
 position = Vector2(432, 888)
 shape = SubResource("S9")
 
-[node name="Wall84" type="CollisionShape2D" parent="Walls"]
+[node name="Wall84" type="CollisionShape2D" parent="Walls" unique_id=396823972]
 position = Vector2(600, 936)
 shape = SubResource("S4")
 
-[node name="Wall85" type="CollisionShape2D" parent="Walls"]
+[node name="Wall85" type="CollisionShape2D" parent="Walls" unique_id=1053722207]
 position = Vector2(984, 888)
 shape = SubResource("S8")
 
-[node name="Wall86" type="CollisionShape2D" parent="Walls"]
+[node name="Wall86" type="CollisionShape2D" parent="Walls" unique_id=1846371996]
 position = Vector2(1368, 936)
 shape = SubResource("S4")
 
-[node name="Wall87" type="CollisionShape2D" parent="Walls"]
+[node name="Wall87" type="CollisionShape2D" parent="Walls" unique_id=75758348]
 position = Vector2(1536, 888)
 shape = SubResource("S9")
 
-[node name="Wall88" type="CollisionShape2D" parent="Walls"]
+[node name="Wall88" type="CollisionShape2D" parent="Walls" unique_id=1892185130]
 position = Vector2(1704, 888)
 shape = SubResource("S14")
 
-[node name="Wall89" type="CollisionShape2D" parent="Walls"]
+[node name="Wall89" type="CollisionShape2D" parent="Walls" unique_id=885912226]
 position = Vector2(1848, 888)
 shape = SubResource("S8")
 
-[node name="Wall90" type="CollisionShape2D" parent="Walls"]
+[node name="Wall90" type="CollisionShape2D" parent="Walls" unique_id=375091834]
 position = Vector2(312, 1056)
 shape = SubResource("S15")
 
-[node name="Wall91" type="CollisionShape2D" parent="Walls"]
+[node name="Wall91" type="CollisionShape2D" parent="Walls" unique_id=1208243411]
 position = Vector2(408, 960)
 shape = SubResource("S2")
 
-[node name="Wall92" type="CollisionShape2D" parent="Walls"]
+[node name="Wall92" type="CollisionShape2D" parent="Walls" unique_id=98829727]
 position = Vector2(1560, 960)
 shape = SubResource("S2")
 
-[node name="Wall93" type="CollisionShape2D" parent="Walls"]
+[node name="Wall93" type="CollisionShape2D" parent="Walls" unique_id=385884229]
 position = Vector2(1656, 1056)
 shape = SubResource("S15")
 
-[node name="Wall94" type="CollisionShape2D" parent="Walls"]
+[node name="Wall94" type="CollisionShape2D" parent="Walls" unique_id=280596065]
 position = Vector2(144, 984)
 shape = SubResource("S10")
 
-[node name="Wall95" type="CollisionShape2D" parent="Walls"]
+[node name="Wall95" type="CollisionShape2D" parent="Walls" unique_id=1361311052]
 position = Vector2(504, 984)
 shape = SubResource("S8")
 
-[node name="Wall96" type="CollisionShape2D" parent="Walls"]
+[node name="Wall96" type="CollisionShape2D" parent="Walls" unique_id=1777546403]
 position = Vector2(672, 984)
 shape = SubResource("S9")
 
-[node name="Wall97" type="CollisionShape2D" parent="Walls"]
+[node name="Wall97" type="CollisionShape2D" parent="Walls" unique_id=981443700]
 position = Vector2(792, 1032)
 shape = SubResource("S4")
 
-[node name="Wall98" type="CollisionShape2D" parent="Walls"]
+[node name="Wall98" type="CollisionShape2D" parent="Walls" unique_id=883694953]
 position = Vector2(984, 984)
 shape = SubResource("S8")
 
-[node name="Wall99" type="CollisionShape2D" parent="Walls"]
+[node name="Wall99" type="CollisionShape2D" parent="Walls" unique_id=1221900675]
 position = Vector2(1176, 1032)
 shape = SubResource("S4")
 
-[node name="Wall100" type="CollisionShape2D" parent="Walls"]
+[node name="Wall100" type="CollisionShape2D" parent="Walls" unique_id=1988610082]
 position = Vector2(1296, 984)
 shape = SubResource("S9")
 
-[node name="Wall101" type="CollisionShape2D" parent="Walls"]
+[node name="Wall101" type="CollisionShape2D" parent="Walls" unique_id=619086984]
 position = Vector2(1464, 984)
 shape = SubResource("S8")
 
-[node name="Wall102" type="CollisionShape2D" parent="Walls"]
+[node name="Wall102" type="CollisionShape2D" parent="Walls" unique_id=1566789879]
 position = Vector2(1824, 984)
 shape = SubResource("S10")
 
-[node name="Wall103" type="CollisionShape2D" parent="Walls"]
+[node name="Wall103" type="CollisionShape2D" parent="Walls" unique_id=917866406]
 position = Vector2(216, 1056)
 shape = SubResource("S2")
 
-[node name="Wall104" type="CollisionShape2D" parent="Walls"]
+[node name="Wall104" type="CollisionShape2D" parent="Walls" unique_id=1790705978]
 position = Vector2(1752, 1056)
 shape = SubResource("S2")
 
-[node name="Wall105" type="CollisionShape2D" parent="Walls"]
+[node name="Wall105" type="CollisionShape2D" parent="Walls" unique_id=1550588990]
 position = Vector2(120, 1128)
 shape = SubResource("S4")
 
-[node name="Wall106" type="CollisionShape2D" parent="Walls"]
+[node name="Wall106" type="CollisionShape2D" parent="Walls" unique_id=612125274]
 position = Vector2(384, 1080)
 shape = SubResource("S9")
 
-[node name="Wall107" type="CollisionShape2D" parent="Walls"]
+[node name="Wall107" type="CollisionShape2D" parent="Walls" unique_id=596902880]
 position = Vector2(624, 1080)
 shape = SubResource("S10")
 
-[node name="Wall108" type="CollisionShape2D" parent="Walls"]
+[node name="Wall108" type="CollisionShape2D" parent="Walls" unique_id=1776804722]
 position = Vector2(984, 1176)
 shape = SubResource("S12")
 
-[node name="Wall109" type="CollisionShape2D" parent="Walls"]
+[node name="Wall109" type="CollisionShape2D" parent="Walls" unique_id=2106930535]
 position = Vector2(1344, 1080)
 shape = SubResource("S10")
 
-[node name="Wall110" type="CollisionShape2D" parent="Walls"]
+[node name="Wall110" type="CollisionShape2D" parent="Walls" unique_id=860008829]
 position = Vector2(1584, 1080)
 shape = SubResource("S9")
 
-[node name="Wall111" type="CollisionShape2D" parent="Walls"]
+[node name="Wall111" type="CollisionShape2D" parent="Walls" unique_id=2081966623]
 position = Vector2(1848, 1128)
 shape = SubResource("S4")
 
-[node name="Wall112" type="CollisionShape2D" parent="Walls"]
+[node name="Wall112" type="CollisionShape2D" parent="Walls" unique_id=1981795825]
 position = Vector2(696, 1152)
 shape = SubResource("S2")
 
-[node name="Wall113" type="CollisionShape2D" parent="Walls"]
+[node name="Wall113" type="CollisionShape2D" parent="Walls" unique_id=1814585985]
 position = Vector2(1272, 1152)
 shape = SubResource("S2")
 
-[node name="Wall114" type="CollisionShape2D" parent="Walls"]
+[node name="Wall114" type="CollisionShape2D" parent="Walls" unique_id=1346052147]
 position = Vector2(216, 1176)
 shape = SubResource("S14")
 
-[node name="Wall115" type="CollisionShape2D" parent="Walls"]
+[node name="Wall115" type="CollisionShape2D" parent="Walls" unique_id=135304874]
 position = Vector2(456, 1176)
 shape = SubResource("S14")
 
-[node name="Wall116" type="CollisionShape2D" parent="Walls"]
+[node name="Wall116" type="CollisionShape2D" parent="Walls" unique_id=1312637579]
 position = Vector2(600, 1272)
 shape = SubResource("S12")
 
-[node name="Wall117" type="CollisionShape2D" parent="Walls"]
+[node name="Wall117" type="CollisionShape2D" parent="Walls" unique_id=1688774689]
 position = Vector2(792, 1272)
 shape = SubResource("S12")
 
-[node name="Wall118" type="CollisionShape2D" parent="Walls"]
+[node name="Wall118" type="CollisionShape2D" parent="Walls" unique_id=1219182704]
 position = Vector2(1176, 1272)
 shape = SubResource("S12")
 
-[node name="Wall119" type="CollisionShape2D" parent="Walls"]
+[node name="Wall119" type="CollisionShape2D" parent="Walls" unique_id=240009433]
 position = Vector2(1368, 1272)
 shape = SubResource("S12")
 
-[node name="Wall120" type="CollisionShape2D" parent="Walls"]
+[node name="Wall120" type="CollisionShape2D" parent="Walls" unique_id=1426944889]
 position = Vector2(1512, 1176)
 shape = SubResource("S14")
 
-[node name="Wall121" type="CollisionShape2D" parent="Walls"]
+[node name="Wall121" type="CollisionShape2D" parent="Walls" unique_id=1787917447]
 position = Vector2(1752, 1176)
 shape = SubResource("S14")
 
-[node name="Wall122" type="CollisionShape2D" parent="Walls"]
+[node name="Wall122" type="CollisionShape2D" parent="Walls" unique_id=506365836]
 position = Vector2(216, 1344)
 shape = SubResource("S15")
 
-[node name="Wall123" type="CollisionShape2D" parent="Walls"]
+[node name="Wall123" type="CollisionShape2D" parent="Walls" unique_id=662177643]
 position = Vector2(504, 1296)
 shape = SubResource("S7")
 
-[node name="Wall124" type="CollisionShape2D" parent="Walls"]
+[node name="Wall124" type="CollisionShape2D" parent="Walls" unique_id=1093053999]
 position = Vector2(1464, 1296)
 shape = SubResource("S7")
 
-[node name="Wall125" type="CollisionShape2D" parent="Walls"]
+[node name="Wall125" type="CollisionShape2D" parent="Walls" unique_id=596762285]
 position = Vector2(1752, 1344)
 shape = SubResource("S15")
 
-[node name="Wall126" type="CollisionShape2D" parent="Walls"]
+[node name="Wall126" type="CollisionShape2D" parent="Walls" unique_id=1349435873]
 position = Vector2(120, 1320)
 shape = SubResource("S4")
 
-[node name="Wall127" type="CollisionShape2D" parent="Walls"]
+[node name="Wall127" type="CollisionShape2D" parent="Walls" unique_id=77051554]
 position = Vector2(312, 1320)
 shape = SubResource("S4")
 
-[node name="Wall128" type="CollisionShape2D" parent="Walls"]
+[node name="Wall128" type="CollisionShape2D" parent="Walls" unique_id=1464666010]
 position = Vector2(720, 1272)
 shape = SubResource("S9")
 
-[node name="Wall129" type="CollisionShape2D" parent="Walls"]
+[node name="Wall129" type="CollisionShape2D" parent="Walls" unique_id=1709753671]
 position = Vector2(1248, 1272)
 shape = SubResource("S9")
 
-[node name="Wall130" type="CollisionShape2D" parent="Walls"]
+[node name="Wall130" type="CollisionShape2D" parent="Walls" unique_id=1869604759]
 position = Vector2(1656, 1320)
 shape = SubResource("S4")
 
-[node name="Wall131" type="CollisionShape2D" parent="Walls"]
+[node name="Wall131" type="CollisionShape2D" parent="Walls" unique_id=1765210434]
 position = Vector2(1848, 1320)
 shape = SubResource("S4")
 
-[node name="Wall132" type="CollisionShape2D" parent="Walls"]
+[node name="Wall132" type="CollisionShape2D" parent="Walls" unique_id=564979833]
 position = Vector2(408, 1368)
 shape = SubResource("S14")
 
-[node name="Wall133" type="CollisionShape2D" parent="Walls"]
+[node name="Wall133" type="CollisionShape2D" parent="Walls" unique_id=864838321]
 position = Vector2(672, 1368)
 shape = SubResource("S9")
 
-[node name="Wall134" type="CollisionShape2D" parent="Walls"]
+[node name="Wall134" type="CollisionShape2D" parent="Walls" unique_id=1988617134]
 position = Vector2(864, 1368)
 shape = SubResource("S9")
 
-[node name="Wall135" type="CollisionShape2D" parent="Walls"]
+[node name="Wall135" type="CollisionShape2D" parent="Walls" unique_id=1401981829]
 position = Vector2(984, 1416)
 shape = SubResource("S4")
 
-[node name="Wall136" type="CollisionShape2D" parent="Walls"]
+[node name="Wall136" type="CollisionShape2D" parent="Walls" unique_id=167483779]
 position = Vector2(1104, 1368)
 shape = SubResource("S9")
 
-[node name="Wall137" type="CollisionShape2D" parent="Walls"]
+[node name="Wall137" type="CollisionShape2D" parent="Walls" unique_id=1348830120]
 position = Vector2(1296, 1368)
 shape = SubResource("S9")
 
-[node name="Wall138" type="CollisionShape2D" parent="Walls"]
+[node name="Wall138" type="CollisionShape2D" parent="Walls" unique_id=2143842219]
 position = Vector2(1560, 1368)
 shape = SubResource("S14")
 
-[node name="Wall139" type="CollisionShape2D" parent="Walls"]
+[node name="Wall139" type="CollisionShape2D" parent="Walls" unique_id=1919390305]
 position = Vector2(144, 1464)
 shape = SubResource("S9")
 
-[node name="Wall140" type="CollisionShape2D" parent="Walls"]
+[node name="Wall140" type="CollisionShape2D" parent="Walls" unique_id=2123346803]
 position = Vector2(360, 1464)
 shape = SubResource("S14")
 
-[node name="Wall141" type="CollisionShape2D" parent="Walls"]
+[node name="Wall141" type="CollisionShape2D" parent="Walls" unique_id=119367459]
 position = Vector2(576, 1464)
 shape = SubResource("S9")
 
-[node name="Wall142" type="CollisionShape2D" parent="Walls"]
+[node name="Wall142" type="CollisionShape2D" parent="Walls" unique_id=1980393141]
 position = Vector2(792, 1464)
 shape = SubResource("S5")
 
-[node name="Wall143" type="CollisionShape2D" parent="Walls"]
+[node name="Wall143" type="CollisionShape2D" parent="Walls" unique_id=1455905693]
 position = Vector2(1176, 1464)
 shape = SubResource("S5")
 
-[node name="Wall144" type="CollisionShape2D" parent="Walls"]
+[node name="Wall144" type="CollisionShape2D" parent="Walls" unique_id=1046222911]
 position = Vector2(1392, 1464)
 shape = SubResource("S9")
 
-[node name="Wall145" type="CollisionShape2D" parent="Walls"]
+[node name="Wall145" type="CollisionShape2D" parent="Walls" unique_id=557778205]
 position = Vector2(1608, 1464)
 shape = SubResource("S14")
 
-[node name="Wall146" type="CollisionShape2D" parent="Walls"]
+[node name="Wall146" type="CollisionShape2D" parent="Walls" unique_id=958073238]
 position = Vector2(1824, 1464)
 shape = SubResource("S9")
 
-[node name="Wall147" type="CollisionShape2D" parent="Walls"]
+[node name="Wall147" type="CollisionShape2D" parent="Walls" unique_id=630114979]
 position = Vector2(600, 1560)
 shape = SubResource("S4")
 
-[node name="Wall148" type="CollisionShape2D" parent="Walls"]
+[node name="Wall148" type="CollisionShape2D" parent="Walls" unique_id=1690996807]
 position = Vector2(696, 1560)
 shape = SubResource("S4")
 
-[node name="Wall149" type="CollisionShape2D" parent="Walls"]
+[node name="Wall149" type="CollisionShape2D" parent="Walls" unique_id=763543056]
 position = Vector2(1272, 1560)
 shape = SubResource("S4")
 
-[node name="Wall150" type="CollisionShape2D" parent="Walls"]
+[node name="Wall150" type="CollisionShape2D" parent="Walls" unique_id=825680846]
 position = Vector2(1368, 1560)
 shape = SubResource("S4")
 
-[node name="Wall151" type="CollisionShape2D" parent="Walls"]
+[node name="Wall151" type="CollisionShape2D" parent="Walls" unique_id=1253821072]
 position = Vector2(96, 1560)
 shape = SubResource("S9")
 
-[node name="Wall152" type="CollisionShape2D" parent="Walls"]
+[node name="Wall152" type="CollisionShape2D" parent="Walls" unique_id=2029486435]
 position = Vector2(216, 1608)
 shape = SubResource("S4")
 
-[node name="Wall153" type="CollisionShape2D" parent="Walls"]
+[node name="Wall153" type="CollisionShape2D" parent="Walls" unique_id=132389549]
 position = Vector2(312, 1656)
 shape = SubResource("S12")
 
-[node name="Wall154" type="CollisionShape2D" parent="Walls"]
+[node name="Wall154" type="CollisionShape2D" parent="Walls" unique_id=459705455]
 position = Vector2(456, 1560)
 shape = SubResource("S14")
 
-[node name="Wall155" type="CollisionShape2D" parent="Walls"]
+[node name="Wall155" type="CollisionShape2D" parent="Walls" unique_id=82314843]
 position = Vector2(792, 1656)
 shape = SubResource("S12")
 
-[node name="Wall156" type="CollisionShape2D" parent="Walls"]
+[node name="Wall156" type="CollisionShape2D" parent="Walls" unique_id=1781627161]
 position = Vector2(984, 1560)
 shape = SubResource("S14")
 
-[node name="Wall157" type="CollisionShape2D" parent="Walls"]
+[node name="Wall157" type="CollisionShape2D" parent="Walls" unique_id=853394100]
 position = Vector2(1176, 1656)
 shape = SubResource("S12")
 
-[node name="Wall158" type="CollisionShape2D" parent="Walls"]
+[node name="Wall158" type="CollisionShape2D" parent="Walls" unique_id=78992593]
 position = Vector2(1512, 1560)
 shape = SubResource("S14")
 
-[node name="Wall159" type="CollisionShape2D" parent="Walls"]
+[node name="Wall159" type="CollisionShape2D" parent="Walls" unique_id=1207506372]
 position = Vector2(1656, 1656)
 shape = SubResource("S12")
 
-[node name="Wall160" type="CollisionShape2D" parent="Walls"]
+[node name="Wall160" type="CollisionShape2D" parent="Walls" unique_id=1322239887]
 position = Vector2(1752, 1608)
 shape = SubResource("S4")
 
-[node name="Wall161" type="CollisionShape2D" parent="Walls"]
+[node name="Wall161" type="CollisionShape2D" parent="Walls" unique_id=888415032]
 position = Vector2(1872, 1560)
 shape = SubResource("S9")
 
-[node name="Wall162" type="CollisionShape2D" parent="Walls"]
+[node name="Wall162" type="CollisionShape2D" parent="Walls" unique_id=1533903130]
 position = Vector2(504, 1728)
 shape = SubResource("S15")
 
-[node name="Wall163" type="CollisionShape2D" parent="Walls"]
+[node name="Wall163" type="CollisionShape2D" parent="Walls" unique_id=87575811]
 position = Vector2(984, 1680)
 shape = SubResource("S7")
 
-[node name="Wall164" type="CollisionShape2D" parent="Walls"]
+[node name="Wall164" type="CollisionShape2D" parent="Walls" unique_id=1903710242]
 position = Vector2(1464, 1728)
 shape = SubResource("S15")
 
-[node name="Wall165" type="CollisionShape2D" parent="Walls"]
+[node name="Wall165" type="CollisionShape2D" parent="Walls" unique_id=1072264900]
 position = Vector2(144, 1656)
 shape = SubResource("S9")
 
-[node name="Wall166" type="CollisionShape2D" parent="Walls"]
+[node name="Wall166" type="CollisionShape2D" parent="Walls" unique_id=1855790706]
 position = Vector2(384, 1656)
 shape = SubResource("S9")
 
-[node name="Wall167" type="CollisionShape2D" parent="Walls"]
+[node name="Wall167" type="CollisionShape2D" parent="Walls" unique_id=357583004]
 position = Vector2(888, 1752)
 shape = SubResource("S12")
 
-[node name="Wall168" type="CollisionShape2D" parent="Walls"]
+[node name="Wall168" type="CollisionShape2D" parent="Walls" unique_id=1937163715]
 position = Vector2(1080, 1752)
 shape = SubResource("S12")
 
-[node name="Wall169" type="CollisionShape2D" parent="Walls"]
+[node name="Wall169" type="CollisionShape2D" parent="Walls" unique_id=1185076130]
 position = Vector2(1584, 1656)
 shape = SubResource("S9")
 
-[node name="Wall170" type="CollisionShape2D" parent="Walls"]
+[node name="Wall170" type="CollisionShape2D" parent="Walls" unique_id=1854466779]
 position = Vector2(1824, 1656)
 shape = SubResource("S9")
 
-[node name="Wall171" type="CollisionShape2D" parent="Walls"]
+[node name="Wall171" type="CollisionShape2D" parent="Walls" unique_id=10629552]
 position = Vector2(120, 1752)
 shape = SubResource("S8")
 
-[node name="Wall172" type="CollisionShape2D" parent="Walls"]
+[node name="Wall172" type="CollisionShape2D" parent="Walls" unique_id=862444716]
 position = Vector2(240, 1752)
 shape = SubResource("S9")
 
-[node name="Wall173" type="CollisionShape2D" parent="Walls"]
+[node name="Wall173" type="CollisionShape2D" parent="Walls" unique_id=681971447]
 position = Vector2(408, 1800)
 shape = SubResource("S4")
 
-[node name="Wall174" type="CollisionShape2D" parent="Walls"]
+[node name="Wall174" type="CollisionShape2D" parent="Walls" unique_id=1690640361]
 position = Vector2(672, 1752)
 shape = SubResource("S10")
 
-[node name="Wall175" type="CollisionShape2D" parent="Walls"]
+[node name="Wall175" type="CollisionShape2D" parent="Walls" unique_id=299788252]
 position = Vector2(1296, 1752)
 shape = SubResource("S10")
 
-[node name="Wall176" type="CollisionShape2D" parent="Walls"]
+[node name="Wall176" type="CollisionShape2D" parent="Walls" unique_id=889363742]
 position = Vector2(1560, 1800)
 shape = SubResource("S4")
 
-[node name="Wall177" type="CollisionShape2D" parent="Walls"]
+[node name="Wall177" type="CollisionShape2D" parent="Walls" unique_id=520831121]
 position = Vector2(1728, 1752)
 shape = SubResource("S9")
 
-[node name="Wall178" type="CollisionShape2D" parent="Walls"]
+[node name="Wall178" type="CollisionShape2D" parent="Walls" unique_id=1736549809]
 position = Vector2(1848, 1752)
 shape = SubResource("S8")
 
-[node name="Wall179" type="CollisionShape2D" parent="Walls"]
+[node name="Wall179" type="CollisionShape2D" parent="Walls" unique_id=1701403686]
 position = Vector2(120, 1848)
 shape = SubResource("S8")
 
-[node name="Wall180" type="CollisionShape2D" parent="Walls"]
+[node name="Wall180" type="CollisionShape2D" parent="Walls" unique_id=642682275]
 position = Vector2(216, 1848)
 shape = SubResource("S8")
 
-[node name="Wall181" type="CollisionShape2D" parent="Walls"]
+[node name="Wall181" type="CollisionShape2D" parent="Walls" unique_id=721773077]
 position = Vector2(360, 1848)
 shape = SubResource("S8")
 
-[node name="Wall182" type="CollisionShape2D" parent="Walls"]
+[node name="Wall182" type="CollisionShape2D" parent="Walls" unique_id=1634810565]
 position = Vector2(600, 1848)
 shape = SubResource("S8")
 
-[node name="Wall183" type="CollisionShape2D" parent="Walls"]
+[node name="Wall183" type="CollisionShape2D" parent="Walls" unique_id=246661800]
 position = Vector2(696, 1896)
 shape = SubResource("S4")
 
-[node name="Wall184" type="CollisionShape2D" parent="Walls"]
+[node name="Wall184" type="CollisionShape2D" parent="Walls" unique_id=1877937643]
 position = Vector2(816, 1848)
 shape = SubResource("S9")
 
-[node name="Wall185" type="CollisionShape2D" parent="Walls"]
+[node name="Wall185" type="CollisionShape2D" parent="Walls" unique_id=1673930149]
 position = Vector2(984, 1848)
 shape = SubResource("S8")
 
-[node name="Wall186" type="CollisionShape2D" parent="Walls"]
+[node name="Wall186" type="CollisionShape2D" parent="Walls" unique_id=893212069]
 position = Vector2(1152, 1848)
 shape = SubResource("S9")
 
-[node name="Wall187" type="CollisionShape2D" parent="Walls"]
+[node name="Wall187" type="CollisionShape2D" parent="Walls" unique_id=2140596115]
 position = Vector2(1272, 1896)
 shape = SubResource("S4")
 
-[node name="Wall188" type="CollisionShape2D" parent="Walls"]
+[node name="Wall188" type="CollisionShape2D" parent="Walls" unique_id=1494077481]
 position = Vector2(1368, 1848)
 shape = SubResource("S8")
 
-[node name="Wall189" type="CollisionShape2D" parent="Walls"]
+[node name="Wall189" type="CollisionShape2D" parent="Walls" unique_id=1312697271]
 position = Vector2(1608, 1848)
 shape = SubResource("S8")
 
-[node name="Wall190" type="CollisionShape2D" parent="Walls"]
+[node name="Wall190" type="CollisionShape2D" parent="Walls" unique_id=1269140380]
 position = Vector2(1752, 1848)
 shape = SubResource("S8")
 
-[node name="Wall191" type="CollisionShape2D" parent="Walls"]
+[node name="Wall191" type="CollisionShape2D" parent="Walls" unique_id=1773681490]
 position = Vector2(1848, 1848)
 shape = SubResource("S8")
 
-[node name="Wall192" type="CollisionShape2D" parent="Walls"]
+[node name="Wall192" type="CollisionShape2D" parent="Walls" unique_id=1786408018]
 position = Vector2(360, 1944)
 shape = SubResource("S16")
 
-[node name="Wall193" type="CollisionShape2D" parent="Walls"]
+[node name="Wall193" type="CollisionShape2D" parent="Walls" unique_id=2036451505]
 position = Vector2(840, 1944)
 shape = SubResource("S5")
 
-[node name="Wall194" type="CollisionShape2D" parent="Walls"]
+[node name="Wall194" type="CollisionShape2D" parent="Walls" unique_id=914754301]
 position = Vector2(1128, 1944)
 shape = SubResource("S5")
 
-[node name="Wall195" type="CollisionShape2D" parent="Walls"]
+[node name="Wall195" type="CollisionShape2D" parent="Walls" unique_id=2089430000]
 position = Vector2(1608, 1944)
 shape = SubResource("S16")
 
-[node name="Door" type="StaticBody2D" parent="."]
-collision_layer = 1
+[node name="Door" type="StaticBody2D" parent="." unique_id=621049583]
 collision_mask = 0
 
-[node name="DoorShape" type="CollisionShape2D" parent="Door"]
+[node name="DoorShape" type="CollisionShape2D" parent="Door" unique_id=602215163]
 position = Vector2(984, 1944)
 shape = SubResource("SDoor")
 disabled = true

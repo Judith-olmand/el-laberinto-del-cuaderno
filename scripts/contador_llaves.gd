@@ -10,11 +10,11 @@ func _ready() -> void:
 	llaves_label.set_text(str(llaves_consguidas))
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-	
-	
 func conseguir_llaves() -> void:
 	llaves_consguidas += 1
 	llaves_label.set_text(str(llaves_consguidas))
+
+
+# Muestra el progreso en formato X/Y (se usa en el menú de pausa).
+func establecer(recogidas: int, totales: int) -> void:
+	llaves_label.set_text("%d/%d" % [recogidas, totales])

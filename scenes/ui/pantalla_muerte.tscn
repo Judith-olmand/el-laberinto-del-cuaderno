@@ -1,0 +1,61 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/pantalla_muerte.gd" id="1_scr"]
+[ext_resource type="FontFile" uid="uid://d0y3gcvxp3bit" path="res://assets/fonts/ArchitectsDaughter.ttf" id="2_fuente"]
+
+[node name="PantallaMuerte" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_scr")
+
+[node name="Fondo" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0.97, 0.85, 0.95)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="Titulo" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1, 0.1, 0.1, 1)
+theme_override_fonts/font = ExtResource("2_fuente")
+theme_override_font_sizes/font_size = 64
+text = "¡Te has quedado sin corazones!
+¿Qué quieres hacer?"
+horizontal_alignment = 1
+
+[node name="BotonNuevaPartida" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_fuente")
+theme_override_font_sizes/font_size = 52
+text = "NUEVA PARTIDA"
+
+[node name="BotonMenuPrincipal" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_fuente")
+theme_override_font_sizes/font_size = 52
+text = "MENÚ PRINCIPAL"
+
+[connection signal="pressed" from="CenterContainer/VBoxContainer/BotonNuevaPartida" to="." method="_on_boton_nueva_partida_pressed"]
+[connection signal="pressed" from="CenterContainer/VBoxContainer/BotonMenuPrincipal" to="." method="_on_boton_menu_principal_pressed"]

@@ -53,6 +53,12 @@ theme_override_fonts/font = ExtResource("2_a0umu")
 theme_override_font_sizes/font_size = 32
 text = "REANUDAR"
 
+[node name="BotonReiniciar" type="Button" parent="ColorRect/CenterContainer/VBoxContainer" unique_id=224908100]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_a0umu")
+theme_override_font_sizes/font_size = 32
+text = "REINICIAR PARTIDA"
+
 [node name="BotonQuitar" type="Button" parent="ColorRect/CenterContainer/VBoxContainer" unique_id=224908187]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_a0umu")
@@ -64,3 +70,4 @@ layout_mode = 0
 
 [connection signal="pressed" from="ColorRect/CenterContainer/VBoxContainer/BotonReanudar" to="." method="_on_boton_reanudar_pressed"]
 [connection signal="pressed" from="ColorRect/CenterContainer/VBoxContainer/BotonQuitar" to="." method="_on_boton_quitar_pressed"]
+[connection signal="pressed" from="ColorRect/CenterContainer/VBoxContainer/BotonReiniciar" to="." method="_on_boton_reiniciar_pressed"]

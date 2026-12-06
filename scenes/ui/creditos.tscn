@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://c4rvq0135dyow"]
+
+[ext_resource type="Script" uid="uid://b5edbylo4x7sd" path="res://scripts/creditos.gd" id="1_scr"]
+[ext_resource type="FontFile" uid="uid://d0y3gcvxp3bit" path="res://assets/fonts/ArchitectsDaughter.ttf" id="2_fuente"]
+
+[node name="Creditos" type="ColorRect" unique_id=217302526]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+script = ExtResource("1_scr")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=934944905]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=1563333726]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer" unique_id=971679651]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="Mensaje" type="Label" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=627511531]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_fuente")
+theme_override_font_sizes/font_size = 56
+text = "Creadora - Judith Olmedo
+Arte - Amara Nieto
+Audio - MierdIA"
+horizontal_alignment = 1
+
+[node name="BotonCerrar" type="Button" parent="CenterContainer/PanelContainer/VBoxContainer" unique_id=1016234585]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("2_fuente")
+theme_override_font_sizes/font_size = 40
+text = "CERRAR"
+
+[connection signal="pressed" from="CenterContainer/PanelContainer/VBoxContainer/BotonCerrar" to="." method="_on_boton_cerrar_pressed"]

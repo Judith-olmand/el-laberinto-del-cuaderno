@@ -1,6 +1,8 @@
 class_name MenuPausa
 extends Control
 
+signal reiniciar_pedido
+
 @export var duracion_aparicion_menu := 0.3
 @export var duracion_movimiento_contenedor := 0.2
 
@@ -83,3 +85,7 @@ func _on_boton_reanudar_pressed() -> void:
 func _on_boton_quitar_pressed() -> void:
 	if visible:
 		get_tree().quit()
+
+
+func _on_boton_reiniciar_pressed() -> void:
+	reiniciar_pedido.emit()

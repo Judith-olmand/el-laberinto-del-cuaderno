@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://o5xangt3ylov" path="res://assets/sprites/dragon/dragon-walk-trimmed.png" id="1_b4h5n"]
 [ext_resource type="Texture2D" uid="uid://bgc25d7cxcgen" path="res://assets/sprites/dragon/dragon-walk-trimmed_izquierda.png" id="2_53anw"]
+[ext_resource type="Script" path="res://scripts/dragon.gd" id="9_scr"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ddnx0"]
 atlas = ExtResource("1_b4h5n")
@@ -315,6 +316,7 @@ radius = 59.0
 height = 142.0
 
 [node name="Dragon" type="Area2D" unique_id=1320821477]
+script = ExtResource("9_scr")
 position = Vector2(472, 269)
 metadata/_edit_group_ = true
 

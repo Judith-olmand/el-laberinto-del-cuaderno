@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bmnq1pn3he8ab" path="res://assets/sprites/lobo/lobo-run-trimmed.png" id="1_ywnaq"]
 [ext_resource type="Texture2D" uid="uid://pr4h6vgw8nip" path="res://assets/sprites/lobo/lobo-run-trimmedIzquierda.png" id="2_4vlsj"]
+[ext_resource type="Script" path="res://scripts/lobo.gd" id="9_scr"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_g8k34"]
 atlas = ExtResource("1_ywnaq")
@@ -328,6 +329,7 @@ animations = [{
 radius = 9.0
 
 [node name="lobo" type="Area2D" unique_id=1203812344]
+script = ExtResource("9_scr")
 position = Vector2(336, 293)
 metadata/_edit_group_ = true
 
