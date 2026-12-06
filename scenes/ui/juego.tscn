@@ -7,10 +7,10 @@
 [node name="Juego" type="Node" unique_id=1588229688]
 script = ExtResource("1_3rkbk")
 
-[node name="ContenedorNivel" type="Node2D" parent="."]
+[node name="ContenedorNivel" type="Node2D" parent="." unique_id=1272806928]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=851960388]
 
-[node name="Hud" parent="CanvasLayer" instance=ExtResource("4_hud")]
+[node name="Hud" parent="CanvasLayer" unique_id=1845049541 instance=ExtResource("4_hud")]
 
 [node name="MenuPausa" parent="CanvasLayer" unique_id=460337531 instance=ExtResource("3_j7gtb")]
